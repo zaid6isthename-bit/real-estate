@@ -4,11 +4,14 @@ __pycache__/
 .env
 venv/
 ENV/
-model.pkl
-metadata.pkl
+# model.pkl
+# metadata.pkl
 node_modules/
 .next/
 out/
 build/
 .DS_Store
 *.log
+*.csv
+!backend/*.csv
+*.pdf
