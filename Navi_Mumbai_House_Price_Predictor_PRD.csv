@@ -1,0 +1,116 @@
+"Product Requirements Document (PRD)"
+"Navi Mumbai House Price Predictor"
+""
+""
+"1. Product Overview"
+"The Navi Mumbai House Price Predictor is a Machine Learning-based web application that estimates the market price of residential properties in Navi Mumbai based on user inputs such as location, area, number of bedrooms, amenities, property age, and nearby infrastructure."
+"2. Objectives"
+"* Predict accurate housing prices in Navi Mumbai using historical housing data"
+"* Reduce dependency on brokers for price estimation"
+"* Enable transparent real estate pricing"
+"* Assist users in financial planning before purchasing property"
+"* Provide location-based price trends across Navi Mumbai"
+"3. Target Users"
+"User Type
+Needs
+Buyers
+Estimate fair property value
+Sellers
+Decide selling price
+Investors
+Analyze ROI
+Agents
+Price benchmarking
+Students/Researchers
+Market analysis
+4. Geographic Scope"
+"* Vashi"
+"* Nerul"
+"* Belapur"
+"* Kharghar"
+"* Panvel"
+"* Airoli"
+"* Ghansoli"
+"* Kamothe"
+"* Taloja"
+"* Ulwe"
+"5. Key Features"
+"5.1 User Input Module"
+"* Location"
+"* Carpet Area (sq. ft)"
+"* Number of Bedrooms (BHK)"
+"* Number of Bathrooms"
+"* Property Age"
+"* Floor Number"
+"* Total Floors"
+"* Parking Availability"
+"* Furnishing Status"
+"* Proximity to Railway Station, Metro, Schools, Hospitals"
+"5.2 Prediction Engine"
+"* Linear Regression"
+"* Random Forest"
+"* Gradient Boosting"
+"5.3 Price Visualization"
+"* Predicted Price Display"
+"* Price Range (Min-Max)"
+"* Location Price Trend Graph"
+"* Cost per sq. ft comparison"
+"6. Functional Requirements"
+"ID
+Requirement
+FR1
+User must be able to input property details
+FR2
+System must validate inputs
+FR3
+System must predict price based on trained model
+FR4
+System must display predicted price
+FR5
+System must visualize price trends
+FR6
+System must allow resetting inputs
+7. Non-Functional Requirements"
+"Category
+Requirement
+Performance
+Prediction within 3 seconds
+Usability
+Simple UI
+Reliability
+= 90% prediction accuracy
+Scalability
+Add other cities later
+Security
+No user data stored
+8. Technology Stack"
+"Layer
+Technology
+Frontend
+HTML, CSS, JavaScript / React
+Backend
+Python (Flask)
+ML Model
+Scikit-Learn
+Database
+CSV / MongoDB
+Deployment
+Heroku / AWS
+9. Workflow"
+"1. User enters property details"
+"2. Data is preprocessed"
+"3. ML model predicts property price"
+"4. Price is displayed on UI"
+"5. Graphs and trends shown"
+"10. Success Metrics"
+"* Prediction accuracy = 90%"
+"* User satisfaction"
+"* Reduced pricing errors"
+"* Model performance (RMSE)"
+"11. Future Enhancements"
+"* Rental Price Prediction"
+"* Map-based property heatmap"
+"* AI chatbot assistance"
+"* Loan EMI estimator"
+"* Integration with real estate APIs"
+"* Investment recommendation system"
